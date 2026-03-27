@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#475569"/>
+  <g transform="translate(80, 90)" fill="none" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Chart bars -->
+    <rect x="20" y="192" width="56" height="128" rx="6" fill="#818cf8" stroke="none"/>
+    <rect x="100" y="128" width="56" height="192" rx="6" fill="#f59e0b" stroke="none"/>
+    <rect x="180" y="152" width="56" height="168" rx="6" fill="#14b8a6" stroke="none"/>
+    <rect x="260" y="80" width="56" height="240" rx="6" fill="#818cf8" stroke="none"/>
+    <!-- Trend line -->
+    <polyline points="48,172 128,108 208,128 288,60" stroke="#e2e8f0" stroke-width="8" fill="none"/>
+    <circle cx="48" cy="172" r="10" fill="#e2e8f0"/>
+    <circle cx="128" cy="108" r="10" fill="#e2e8f0"/>
+    <circle cx="208" cy="128" r="10" fill="#e2e8f0"/>
+    <circle cx="288" cy="60" r="10" fill="#e2e8f0"/>
+  </g>
+</svg>
